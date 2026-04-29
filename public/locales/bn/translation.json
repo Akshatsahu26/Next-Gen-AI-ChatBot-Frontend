@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "ব্যাংকসেবা",
+    "cancel": "বাতিল করুন",
+    "close": "বন্ধ করুন",
+    "processing": "প্রক্রিয়াকরণ চলছে",
+    "loading": "লোড হচ্ছে",
+    "user": "ব্যবহারকারী"
+  },
+  "language": {
+    "label": "ভাষা",
+    "search": "ভাষা খুঁজুন",
+    "noResults": "কোনো ভাষা পাওয়া যায়নি",
+    "groups": {
+      "indian": "ভারতীয় ভাষাসমূহ",
+      "global": "গ্লোবাল ভাষাসমূহ"
+    },
+    "changed": "ভাষা {{language}} এ পরিবর্তিত হয়েছে"
+  },
+  "navbar": {
+    "logout": "লগআউট",
+    "backHome": "হোমে ফিরে যান"
+  },
+  "login": {
+    "subtitle": "নিরাপদ ব্যাংকিং অ্যাক্সেস",
+    "identifier": "ইমেল বা ফোন",
+    "identifierPlaceholder": "akshat@test.com বা 9876543210",
+    "password": "পাসওয়ার্ড",
+    "rememberMe": "এই ডিভাইসে সাইন ইন থাকুন",
+    "invalid": "দয়া করে একটি সঠিক ইমেল/ফোন এবং পাসওয়ার্ড দিন (ন্যূনতম 6 অক্ষর)।",
+    "failed": "লগইন ব্যর্থ হয়েছে। অনুগ্রহ করে তথ্য যাচাই করুন।",
+    "signingIn": "সাইন ইন হচ্ছে...",
+    "submit": "হোমে লগইন করুন"
+  },
+  "home": {
+    "loadingSecure": "নিরাপদ হোম লোড হচ্ছে...",
+    "sessionExpired": "সেশন শেষ হয়ে গেছে। আবার লগইন করুন।",
+    "failedTransactions": "লেনদেন আনা যায়নি।",
+    "toastBalance": "বর্তমান ব্যালেন্স: ₹{{value}}",
+    "toastTransactions": "লেনদেন রিফ্রেশ হয়েছে",
+    "complaintSuccess": "অভিযোগ সফলভাবে জমা হয়েছে",
+    "transactionsLoading": "লেনদেন লোড হচ্ছে..."
+  },
+  "quickActions": {
+    "title": "দ্রুত কাজ",
+    "checkBalance": "ব্যালেন্স দেখুন",
+    "sendMoney": "টাকা পাঠান",
+    "viewTransactions": "লেনদেন দেখুন",
+    "raiseComplaint": "অভিযোগ করুন"
+  },
+  "account": {
+    "overview": "অ্যাকাউন্ট ওভারভিউ",
+    "secureNote": "আপনার অ্যাকাউন্ট BankSeva নিরাপদ লগইনে সুরক্ষিত।"
+  },
+  "balance": {
+    "available": "উপলব্ধ ব্যালেন্স",
+    "hide": "ব্যালেন্স লুকান",
+    "show": "ব্যালেন্স দেখান"
+  },
+  "transactions": {
+    "recent": "সাম্প্রতিক লেনদেন",
+    "date": "তারিখ",
+    "type": "ধরন",
+    "counterparty": "প্রতিপক্ষ",
+    "amount": "পরিমাণ",
+    "credit": "ক্রেডিট",
+    "debit": "ডেবিট",
+    "none": "কোনো লেনদেন পাওয়া যায়নি"
+  },
+  "complaint": {
+    "title": "অভিযোগ করুন",
+    "titlePlaceholder": "শিরোনাম",
+    "descriptionPlaceholder": "সমস্যা বর্ণনা করুন",
+    "submitting": "জমা দেওয়া হচ্ছে...",
+    "submit": "অভিযোগ জমা দিন",
+    "success": "অভিযোগ জমা হয়েছে। টিকিট: {{ticketId}}",
+    "failed": "অভিযোগ জমা দিতে ব্যর্থ"
+  },
+  "chat": {
+    "title": "BankSeva AI সহকারী",
+    "empty": "ফ্রড, EMI, লেনদেন ইনসাইট বা অভিযোগ সহায়তা সম্পর্কে জিজ্ঞাসা করুন।",
+    "inputPlaceholder": "একটি প্রশ্ন লিখুন... (যেমন, calculate EMI 100000 10 24)",
+    "send": "পাঠান",
+    "failed": "এই মুহূর্তে অনুরোধ প্রক্রিয়া করা যায়নি।",
+    "complaintSuccess": "অভিযোগ সফলভাবে জমা হয়েছে।"
+  },
+  "password": {
+    "hide": "পাসওয়ার্ড লুকান",
+    "show": "পাসওয়ার্ড দেখান"
+  },
+  "sendMoney": {
+    "title": "টাকা পাঠান",
+    "receiverAccount": "গ্রাহকের অ্যাকাউন্ট নম্বর",
+    "receiverPlaceholder": "8-12 সংখ্যার অ্যাকাউন্ট লিখুন",
+    "amount": "পরিমাণ",
+    "amountPlaceholder": "পরিমাণ লিখুন",
+    "pin": "4-সংখ্যার নিরাপদ PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6-সংখ্যার OTP লিখুন",
+    "generateOtp": "OTP তৈরি করুন",
+    "generating": "তৈরি হচ্ছে...",
+    "invalidBeforeOtp": "OTP তৈরি করার আগে সঠিক অ্যাকাউন্ট এবং পরিমাণ দিন।",
+    "otpMissing": "OTP পাওয়া যায়নি। ব্যাকএন্ড রিস্টার্ট করে আবার চেষ্টা করুন।",
+    "otpGenerated": "OTP সফলভাবে তৈরি হয়েছে: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP তৈরি ব্যর্থ",
+    "invalidSubmit": "অ্যাকাউন্ট, পরিমাণ, PIN এবং OTP সঠিকভাবে পূরণ করুন।",
+    "generateFirst": "দয়া করে আগে OTP তৈরি করুন।",
+    "success": "₹{{amount}} সফলভাবে পাঠানো হয়েছে 💸",
+    "failed": "ট্রান্সফার ব্যর্থ",
+    "submit": "টাকা পাঠান"
+  }
+}

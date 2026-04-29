@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "बँकसेवा",
+    "cancel": "रद्द करा",
+    "close": "बंद करा",
+    "processing": "प्रक्रिया सुरू आहे",
+    "loading": "लोड होत आहे",
+    "user": "वापरकर्ता"
+  },
+  "language": {
+    "label": "भाषा",
+    "search": "भाषा शोधा",
+    "noResults": "भाषा सापडली नाही",
+    "groups": {
+      "indian": "भारतीय भाषा",
+      "global": "जागतिक भाषा"
+    },
+    "changed": "भाषा {{language}} मध्ये बदलली"
+  },
+  "navbar": {
+    "logout": "लॉगआउट",
+    "backHome": "मुख्यपृष्ठावर परत"
+  },
+  "login": {
+    "subtitle": "सुरक्षित बँकिंग प्रवेश",
+    "identifier": "ईमेल किंवा फोन",
+    "identifierPlaceholder": "akshat@test.com किंवा 9876543210",
+    "password": "पासवर्ड",
+    "rememberMe": "या डिव्हाइसवर लॉगिन ठेवावे",
+    "invalid": "कृपया वैध ईमेल/फोन आणि पासवर्ड टाका (किमान 6 अक्षरे).",
+    "failed": "लॉगिन अयशस्वी. कृपया माहिती तपासा.",
+    "signingIn": "साइन इन होत आहे...",
+    "submit": "होममध्ये लॉगिन करा"
+  },
+  "home": {
+    "loadingSecure": "सुरक्षित होम लोड होत आहे...",
+    "sessionExpired": "सेशन संपले. कृपया पुन्हा लॉगिन करा.",
+    "failedTransactions": "व्यवहार आणण्यात अयशस्वी.",
+    "toastBalance": "सध्याचा बॅलन्स: ₹{{value}}",
+    "toastTransactions": "व्यवहार रीफ्रेश झाले",
+    "complaintSuccess": "तक्रार यशस्वीरित्या नोंदवली",
+    "transactionsLoading": "व्यवहार लोड होत आहेत..."
+  },
+  "quickActions": {
+    "title": "त्वरित कृती",
+    "checkBalance": "शिल्लक तपासा",
+    "sendMoney": "पैसे पाठवा",
+    "viewTransactions": "व्यवहार पहा",
+    "raiseComplaint": "तक्रार नोंदवा"
+  },
+  "account": {
+    "overview": "खाते आढावा",
+    "secureNote": "तुमचे खाते BankSeva सुरक्षित लॉगिनने संरक्षित आहे."
+  },
+  "balance": {
+    "available": "उपलब्ध शिल्लक",
+    "hide": "शिल्लक लपवा",
+    "show": "शिल्लक दाखवा"
+  },
+  "transactions": {
+    "recent": "अलीकडील व्यवहार",
+    "date": "तारीख",
+    "type": "प्रकार",
+    "counterparty": "समोरचा पक्ष",
+    "amount": "रक्कम",
+    "credit": "जमा",
+    "debit": "डेबिट",
+    "none": "कोणतेही व्यवहार आढळले नाहीत"
+  },
+  "complaint": {
+    "title": "तक्रार नोंदवा",
+    "titlePlaceholder": "शीर्षक",
+    "descriptionPlaceholder": "समस्या वर्णन करा",
+    "submitting": "सबमिट होत आहे...",
+    "submit": "तक्रार सबमिट करा",
+    "success": "तक्रार सबमिट झाली. तिकीट: {{ticketId}}",
+    "failed": "तक्रार सबमिट करण्यात अयशस्वी"
+  },
+  "chat": {
+    "title": "BankSeva एआय सहाय्यक",
+    "empty": "फ्रॉड, EMI, व्यवहार इनसाइट्स किंवा तक्रार मदतीबद्दल विचारा.",
+    "inputPlaceholder": "प्रश्न टाइप करा... (उदा. calculate EMI 100000 10 24)",
+    "send": "पाठवा",
+    "failed": "आत्ता विनंती प्रक्रिया करता आली नाही.",
+    "complaintSuccess": "तक्रार यशस्वीरित्या सबमिट झाली."
+  },
+  "password": {
+    "hide": "पासवर्ड लपवा",
+    "show": "पासवर्ड दाखवा"
+  },
+  "sendMoney": {
+    "title": "पैसे पाठवा",
+    "receiverAccount": "प्राप्तकर्त्याचा खाते क्रमांक",
+    "receiverPlaceholder": "8-12 अंकी खाते टाका",
+    "amount": "रक्कम",
+    "amountPlaceholder": "रक्कम टाका",
+    "pin": "4-अंकी सुरक्षित PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6-अंकी OTP टाका",
+    "generateOtp": "OTP तयार करा",
+    "generating": "तयार होत आहे...",
+    "invalidBeforeOtp": "OTP तयार करण्यापूर्वी वैध खाते आणि रक्कम टाका.",
+    "otpMissing": "OTP मिळाला नाही. कृपया बॅकएंड रीस्टार्ट करून पुन्हा प्रयत्न करा.",
+    "otpGenerated": "OTP यशस्वीरित्या तयार: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP तयार करण्यात अयशस्वी",
+    "invalidSubmit": "कृपया खाते, रक्कम, PIN आणि OTP योग्य भरा.",
+    "generateFirst": "कृपया आधी OTP तयार करा.",
+    "success": "₹{{amount}} यशस्वीरित्या पाठवले 💸",
+    "failed": "ट्रान्सफर अयशस्वी",
+    "submit": "पैसे पाठवा"
+  }
+}

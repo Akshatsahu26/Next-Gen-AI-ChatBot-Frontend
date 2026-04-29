@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "రద్దు",
+    "close": "మూసివేయి",
+    "processing": "ప్రాసెస్ అవుతోంది",
+    "loading": "లోడ్ అవుతోంది",
+    "user": "వినియోగదారు"
+  },
+  "language": {
+    "label": "భాష",
+    "search": "భాషను వెతకండి",
+    "noResults": "భాషలు కనబడలేదు",
+    "groups": {
+      "indian": "భారతీయ భాషలు",
+      "global": "ప్రపంచ భాషలు"
+    },
+    "changed": "భాష {{language}}కి మార్చబడింది"
+  },
+  "navbar": {
+    "logout": "లాగౌట్",
+    "backHome": "హోమ్‌కు తిరుగు"
+  },
+  "login": {
+    "subtitle": "సురక్షిత బ్యాంకింగ్ యాక్సెస్",
+    "identifier": "ఇమెయిల్ లేదా ఫోన్",
+    "identifierPlaceholder": "akshat@test.com లేదా 9876543210",
+    "password": "పాస్వర్డ్",
+    "rememberMe": "ఈ పరికరంలో సైన్ ఇన్‌గా ఉంచు",
+    "invalid": "దయచేసి సరైన ఇమెయిల్/ఫోన్ మరియు పాస్వర్డ్ ఇవ్వండి (కనీసం 6 అక్షరాలు).",
+    "failed": "లాగిన్ విఫలమైంది. దయచేసి వివరాలు తనిఖీ చేయండి.",
+    "signingIn": "సైన్ ఇన్ అవుతోంది...",
+    "submit": "హోమ్‌లో లాగిన్ అవ్వండి"
+  },
+  "home": {
+    "loadingSecure": "సురక్షిత హోమ్ లోడ్ అవుతోంది...",
+    "sessionExpired": "సెషన్ ముగిసింది. దయచేసి మళ్లీ లాగిన్ అవ్వండి.",
+    "failedTransactions": "లావాదేవీలు తెచ్చడంలో విఫలమైంది.",
+    "toastBalance": "ప్రస్తుత నిల్వ: ₹{{value}}",
+    "toastTransactions": "లావాదేవీలు రిఫ్రెష్ అయ్యాయి",
+    "complaintSuccess": "ఫిర్యాదు విజయవంతంగా నమోదు అయింది",
+    "transactionsLoading": "లావాదేవీలు లోడ్ అవుతున్నాయి..."
+  },
+  "quickActions": {
+    "title": "త్వరిత చర్యలు",
+    "checkBalance": "బ్యాలెన్స్ చూడండి",
+    "sendMoney": "డబ్బు పంపు",
+    "viewTransactions": "లావాదేవీలు చూడండి",
+    "raiseComplaint": "ఫిర్యాదు చేయండి"
+  },
+  "account": {
+    "overview": "ఖాతా అవలోకనం",
+    "secureNote": "మీ ఖాతా BankSeva సురక్షిత లాగిన్‌తో రక్షించబడింది."
+  },
+  "balance": {
+    "available": "అందుబాటులో ఉన్న బ్యాలెన్స్",
+    "hide": "బ్యాలెన్స్ దాచు",
+    "show": "బ్యాలెన్స్ చూపు"
+  },
+  "transactions": {
+    "recent": "ఇటీవలి లావాదేవీలు",
+    "date": "తేదీ",
+    "type": "రకం",
+    "counterparty": "ప్రతిపక్షం",
+    "amount": "మొత్తం",
+    "credit": "క్రెడిట్",
+    "debit": "డెబిట్",
+    "none": "లావాదేవీలు కనిపించలేదు"
+  },
+  "complaint": {
+    "title": "ఫిర్యాదు చేయండి",
+    "titlePlaceholder": "శీర్షిక",
+    "descriptionPlaceholder": "సమస్యను వివరించండి",
+    "submitting": "సబ్మిట్ అవుతోంది...",
+    "submit": "ఫిర్యాదు సమర్పించండి",
+    "success": "ఫిర్యాదు సమర్పించబడింది. టికెట్: {{ticketId}}",
+    "failed": "ఫిర్యాదు సమర్పణ విఫలమైంది"
+  },
+  "chat": {
+    "title": "BankSeva AI సహాయకుడు",
+    "empty": "మోసం, EMI, లావాదేవీ విశ్లేషణలు లేదా ఫిర్యాదు సహాయం గురించి అడగండి.",
+    "inputPlaceholder": "ప్రశ్న టైప్ చేయండి... (ఉదా., calculate EMI 100000 10 24)",
+    "send": "పంపు",
+    "failed": "ఇప్పుడు అభ్యర్థనను ప్రాసెస్ చేయలేము.",
+    "complaintSuccess": "ఫిర్యాదు విజయవంతంగా సమర్పించబడింది."
+  },
+  "password": {
+    "hide": "పాస్వర్డ్ దాచు",
+    "show": "పాస్వర్డ్ చూపు"
+  },
+  "sendMoney": {
+    "title": "డబ్బు పంపు",
+    "receiverAccount": "గ్రహీత ఖాతా సంఖ్య",
+    "receiverPlaceholder": "8-12 అంకెల ఖాతా సంఖ్య నమోదు చేయండి",
+    "amount": "మొత్తం",
+    "amountPlaceholder": "మొత్తం నమోదు చేయండి",
+    "pin": "4 అంకెల సురక్షిత PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6 అంకెల OTP నమోదు చేయండి",
+    "generateOtp": "OTP సృష్టించు",
+    "generating": "సృష్టిస్తోంది...",
+    "invalidBeforeOtp": "OTP సృష్టించే ముందు సరైన ఖాతా మరియు మొత్తం నమోదు చేయండి.",
+    "otpMissing": "OTP రాలేదు. బ్యాకెండ్ రీస్టార్ట్ చేసి మళ్లీ ప్రయత్నించండి.",
+    "otpGenerated": "OTP విజయవంతంగా సృష్టించబడింది: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP సృష్టించడంలో విఫలమైంది",
+    "invalidSubmit": "దయచేసి సరైన ఖాతా, మొత్తం, PIN మరియు OTP వివరాలు ఇవ్వండి.",
+    "generateFirst": "దయచేసి ముందుగా OTP సృష్టించండి.",
+    "success": "₹{{amount}} విజయవంతంగా పంపబడింది 💸",
+    "failed": "ట్రాన్స్‌ఫర్ విఫలమైంది",
+    "submit": "డబ్బు పంపు"
+  }
+}

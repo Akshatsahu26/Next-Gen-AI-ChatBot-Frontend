@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "Cancel",
+    "close": "Close",
+    "processing": "Process ho raha hai",
+    "loading": "Loading",
+    "user": "User"
+  },
+  "language": {
+    "label": "Language",
+    "search": "Language search karo",
+    "noResults": "Koi language nahi mili",
+    "groups": {
+      "indian": "Indian Languages",
+      "global": "Global Languages"
+    },
+    "changed": "Language {{language}} ho gayi"
+  },
+  "navbar": {
+    "logout": "Logout",
+    "backHome": "Back to Home"
+  },
+  "login": {
+    "subtitle": "Secure banking access",
+    "identifier": "Email ya Phone",
+    "identifierPlaceholder": "akshat@test.com ya 9876543210",
+    "password": "Password",
+    "rememberMe": "Is device par signed-in rakho",
+    "invalid": "Valid email/phone aur password dalo (min 6 chars).",
+    "failed": "Login failed. Credentials check karo.",
+    "signingIn": "Signing in...",
+    "submit": "Home me Login"
+  },
+  "home": {
+    "loadingSecure": "Secure home load ho raha hai...",
+    "sessionExpired": "Session expire ho gaya. Dobara login karo.",
+    "failedTransactions": "Transactions fetch nahi ho paye.",
+    "toastBalance": "Current balance: ₹{{value}}",
+    "toastTransactions": "Transactions refreshed",
+    "complaintSuccess": "Complaint successfully raise ho gayi",
+    "transactionsLoading": "Transactions load ho rahe hain..."
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "checkBalance": "Check Balance",
+    "sendMoney": "Send Money",
+    "viewTransactions": "View Transactions",
+    "raiseComplaint": "Raise Complaint"
+  },
+  "account": {
+    "overview": "Account Overview",
+    "secureNote": "Aapka account BankSeva secure login se protected hai."
+  },
+  "balance": {
+    "available": "Available Balance",
+    "hide": "Hide balance",
+    "show": "Show balance"
+  },
+  "transactions": {
+    "recent": "Recent Transactions",
+    "date": "Date",
+    "type": "Type",
+    "counterparty": "Counterparty",
+    "amount": "Amount",
+    "credit": "Credit",
+    "debit": "Debit",
+    "none": "Koi transactions nahi mile"
+  },
+  "sendMoney": {
+    "title": "Send Money",
+    "receiverAccount": "Receiver Account Number",
+    "receiverPlaceholder": "8-12 digit account dalo",
+    "amount": "Amount",
+    "amountPlaceholder": "Amount dalo",
+    "pin": "4-digit Secure PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6-digit OTP dalo",
+    "generateOtp": "Generate OTP",
+    "generating": "Generate ho raha hai...",
+    "invalidBeforeOtp": "OTP generate karne se pehle valid account aur amount dalo.",
+    "otpMissing": "OTP nahi mila. Backend restart karke try karo.",
+    "otpGenerated": "OTP generate ho gaya: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP generate fail",
+    "invalidSubmit": "Valid account, amount, PIN aur OTP complete karo.",
+    "generateFirst": "Pehle OTP generate karo.",
+    "success": "₹{{amount}} successfully sent 💸",
+    "failed": "Transfer fail",
+    "submit": "Send Money"
+  },
+  "complaint": {
+    "title": "Raise Complaint",
+    "titlePlaceholder": "Title",
+    "descriptionPlaceholder": "Issue describe karo",
+    "submitting": "Submit ho raha hai...",
+    "submit": "Submit Complaint",
+    "success": "Complaint submit ho gayi. Ticket: {{ticketId}}",
+    "failed": "Complaint submit fail"
+  },
+  "chat": {
+    "title": "BankSeva AI Assistant",
+    "empty": "Fraud, EMI, transaction insights, ya complaint help ke liye pucho.",
+    "inputPlaceholder": "Query type karo... (e.g., calculate EMI 100000 10 24)",
+    "send": "Send",
+    "failed": "Abhi request process nahi ho payi.",
+    "complaintSuccess": "Complaint successfully submit ho gayi."
+  },
+  "password": {
+    "hide": "Hide password",
+    "show": "Show password"
+  }
+}

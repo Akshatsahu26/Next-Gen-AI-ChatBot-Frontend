@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "processing": "Wird verarbeitet",
+    "loading": "Lädt",
+    "user": "Benutzer"
+  },
+  "language": {
+    "label": "Sprache",
+    "search": "Sprache suchen",
+    "noResults": "Keine Sprachen gefunden",
+    "groups": {
+      "indian": "Indische Sprachen",
+      "global": "Globale Sprachen"
+    },
+    "changed": "Sprache zu {{language}} geändert"
+  },
+  "navbar": {
+    "logout": "Abmelden",
+    "backHome": "Zurück zur Startseite"
+  },
+  "login": {
+    "subtitle": "Sicherer Banking-Zugang",
+    "identifier": "E-Mail oder Telefon",
+    "identifierPlaceholder": "akshat@test.com oder 9876543210",
+    "password": "Passwort",
+    "rememberMe": "Auf diesem Gerät angemeldet bleiben",
+    "invalid": "Bitte geben Sie eine gültige E-Mail/Telefonnummer und ein Passwort ein (mind. 6 Zeichen).",
+    "failed": "Anmeldung fehlgeschlagen. Bitte Zugangsdaten prüfen.",
+    "signingIn": "Anmeldung läuft...",
+    "submit": "Zum Home-Bereich anmelden"
+  },
+  "home": {
+    "loadingSecure": "Sicheres Home wird geladen...",
+    "sessionExpired": "Sitzung abgelaufen. Bitte erneut anmelden.",
+    "failedTransactions": "Transaktionen konnten nicht geladen werden.",
+    "toastBalance": "Aktuelles Guthaben: ₹{{value}}",
+    "toastTransactions": "Transaktionen aktualisiert",
+    "complaintSuccess": "Beschwerde erfolgreich eingereicht",
+    "transactionsLoading": "Transaktionen werden geladen..."
+  },
+  "quickActions": {
+    "title": "Schnellaktionen",
+    "checkBalance": "Guthaben prüfen",
+    "sendMoney": "Geld senden",
+    "viewTransactions": "Transaktionen ansehen",
+    "raiseComplaint": "Beschwerde einreichen"
+  },
+  "account": {
+    "overview": "Kontoübersicht",
+    "secureNote": "Ihr Konto ist durch den sicheren BankSeva-Login geschützt."
+  },
+  "balance": {
+    "available": "Verfügbares Guthaben",
+    "hide": "Guthaben ausblenden",
+    "show": "Guthaben anzeigen"
+  },
+  "transactions": {
+    "recent": "Letzte Transaktionen",
+    "date": "Datum",
+    "type": "Typ",
+    "counterparty": "Gegenpartei",
+    "amount": "Betrag",
+    "credit": "Gutschrift",
+    "debit": "Lastschrift",
+    "none": "Keine Transaktionen gefunden"
+  },
+  "sendMoney": {
+    "title": "Geld senden",
+    "receiverAccount": "Empfängerkontonummer",
+    "receiverPlaceholder": "8-12-stellige Kontonummer eingeben",
+    "amount": "Betrag",
+    "amountPlaceholder": "Betrag eingeben",
+    "pin": "4-stellige Sicherheits-PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6-stellige OTP eingeben",
+    "generateOtp": "OTP generieren",
+    "generating": "Wird generiert...",
+    "invalidBeforeOtp": "Bitte gültige Empfängerkontonummer und Betrag eingeben, bevor OTP generiert wird.",
+    "otpMissing": "OTP nicht erhalten. Bitte Backend neu starten und erneut versuchen.",
+    "otpGenerated": "OTP erfolgreich generiert: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP-Generierung fehlgeschlagen",
+    "invalidSubmit": "Bitte gültige Werte für Konto, Betrag, PIN und OTP eingeben.",
+    "generateFirst": "Bitte zuerst OTP generieren.",
+    "success": "₹{{amount}} erfolgreich gesendet 💸",
+    "failed": "Überweisung fehlgeschlagen",
+    "submit": "Geld senden"
+  },
+  "complaint": {
+    "title": "Beschwerde einreichen",
+    "titlePlaceholder": "Titel",
+    "descriptionPlaceholder": "Problem beschreiben",
+    "submitting": "Wird gesendet...",
+    "submit": "Beschwerde senden",
+    "success": "Beschwerde eingereicht. Ticket: {{ticketId}}",
+    "failed": "Beschwerde konnte nicht eingereicht werden"
+  },
+  "chat": {
+    "title": "BankSeva KI-Assistent",
+    "empty": "Fragen Sie zu Betrug, EMI, Transaktions-Insights oder Beschwerdehilfe.",
+    "inputPlaceholder": "Anfrage eingeben... (z. B. calculate EMI 100000 10 24)",
+    "send": "Senden",
+    "failed": "Anfrage konnte derzeit nicht verarbeitet werden.",
+    "complaintSuccess": "Beschwerde erfolgreich eingereicht."
+  },
+  "password": {
+    "hide": "Passwort verbergen",
+    "show": "Passwort anzeigen"
+  }
+}

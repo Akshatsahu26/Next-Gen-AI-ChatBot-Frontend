@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "ರದ್ದು ಮಾಡಿ",
+    "close": "ಮುಚ್ಚಿ",
+    "processing": "ಪ್ರಕ್ರಿಯೆ ನಡೆಯುತ್ತಿದೆ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+    "user": "ಬಳಕೆದಾರ"
+  },
+  "language": {
+    "label": "ಭಾಷೆ",
+    "search": "ಭಾಷೆ ಹುಡುಕಿ",
+    "noResults": "ಯಾವ ಭಾಷೆಯೂ ಸಿಗಲಿಲ್ಲ",
+    "groups": {
+      "indian": "ಭಾರತೀಯ ಭಾಷೆಗಳು",
+      "global": "ಜಾಗತಿಕ ಭಾಷೆಗಳು"
+    },
+    "changed": "ಭಾಷೆಯನ್ನು {{language}} ಗೆ ಬದಲಿಸಲಾಗಿದೆ"
+  },
+  "navbar": {
+    "logout": "ಲಾಗ್‌ಔಟ್",
+    "backHome": "ಹೋಮ್‌ಗೆ ಹಿಂತಿರುಗಿ"
+  },
+  "login": {
+    "subtitle": "ಸುರಕ್ಷಿತ ಬ್ಯಾಂಕಿಂಗ್ ಪ್ರವೇಶ",
+    "identifier": "ಇಮೇಲ್ ಅಥವಾ ಫೋನ್",
+    "identifierPlaceholder": "akshat@test.com ಅಥವಾ 9876543210",
+    "password": "ಪಾಸ್‌ವರ್ಡ್",
+    "rememberMe": "ಈ ಸಾಧನದಲ್ಲಿ ಸೈನ್ ಇನ್ ಆಗಿಯೇ ಇರಿ",
+    "invalid": "ದಯವಿಟ್ಟು ಮಾನ್ಯ ಇಮೇಲ್/ಫೋನ್ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ (ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳು).",
+    "failed": "ಲಾಗಿನ್ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "signingIn": "ಸೈನ್ ಇನ್ ಆಗುತ್ತಿದೆ...",
+    "submit": "ಹೋಮ್‌ಗೆ ಲಾಗಿನ್ ಮಾಡಿ"
+  },
+  "home": {
+    "loadingSecure": "ಸುರಕ್ಷಿತ ಹೋಮ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "sessionExpired": "ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಲಾಗಿನ್ ಮಾಡಿ.",
+    "failedTransactions": "ವಹಿವಾಟುಗಳನ್ನು ಪಡೆಯಲು ವಿಫಲವಾಗಿದೆ.",
+    "toastBalance": "ಪ್ರಸ್ತುತ ಬ್ಯಾಲೆನ್ಸ್: ₹{{value}}",
+    "toastTransactions": "ವಹಿವಾಟುಗಳು ರಿಫ್ರೆಶ್ ಆಗಿವೆ",
+    "complaintSuccess": "ದೂರು ಯಶಸ್ವಿಯಾಗಿ ದಾಖಲಿಸಲಾಗಿದೆ",
+    "transactionsLoading": "ವಹಿವಾಟುಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ..."
+  },
+  "quickActions": {
+    "title": "ತ್ವರಿತ ಕ್ರಮಗಳು",
+    "checkBalance": "ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ",
+    "sendMoney": "ಹಣ ಕಳುಹಿಸಿ",
+    "viewTransactions": "ವಹಿವಾಟುಗಳನ್ನು ನೋಡಿ",
+    "raiseComplaint": "ದೂರು ದಾಖಲಿಸಿ"
+  },
+  "account": {
+    "overview": "ಖಾತೆ ಅವಲೋಕನ",
+    "secureNote": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು BankSeva ಸುರಕ್ಷಿತ ಲಾಗಿನ್ ರಕ್ಷಿಸಿದೆ."
+  },
+  "balance": {
+    "available": "ಲಭ್ಯ ಇರುವ ಬ್ಯಾಲೆನ್ಸ್",
+    "hide": "ಬ್ಯಾಲೆನ್ಸ್ ಮರೆಮಾಡಿ",
+    "show": "ಬ್ಯಾಲೆನ್ಸ್ ತೋರಿಸಿ"
+  },
+  "transactions": {
+    "recent": "ಇತ್ತೀಚಿನ ವಹಿವಾಟುಗಳು",
+    "date": "ದಿನಾಂಕ",
+    "type": "ಪ್ರಕಾರ",
+    "counterparty": "ಪ್ರತಿಪಕ್ಷ",
+    "amount": "ಮೊತ್ತ",
+    "credit": "ಕ್ರೆಡಿಟ್",
+    "debit": "ಡೆಬಿಟ್",
+    "none": "ಯಾವುದೇ ವಹಿವಾಟುಗಳು ಸಿಗಲಿಲ್ಲ"
+  },
+  "complaint": {
+    "title": "ದೂರು ದಾಖಲಿಸಿ",
+    "titlePlaceholder": "ಶೀರ್ಷಿಕೆ",
+    "descriptionPlaceholder": "ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ",
+    "submitting": "ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ...",
+    "submit": "ದೂರು ಸಲ್ಲಿಸಿ",
+    "success": "ದೂರು ಸಲ್ಲಿಸಲಾಗಿದೆ. ಟಿಕೆಟ್: {{ticketId}}",
+    "failed": "ದೂರು ಸಲ್ಲಿಸಲು ವಿಫಲವಾಗಿದೆ"
+  },
+  "chat": {
+    "title": "BankSeva AI ಸಹಾಯಕ",
+    "empty": "ವಂಚನೆ, EMI, ವಹಿವಾಟು ಮಾಹಿತಿಗಳು ಅಥವಾ ದೂರು ಸಹಾಯ ಕುರಿತು ಕೇಳಿ.",
+    "inputPlaceholder": "ಪ್ರಶ್ನೆ ಟೈಪ್ ಮಾಡಿ... (ಉದಾ., calculate EMI 100000 10 24)",
+    "send": "ಕಳುಹಿಸಿ",
+    "failed": "ಈಗ ವಿನಂತಿಯನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲು ಆಗಲಿಲ್ಲ.",
+    "complaintSuccess": "ದೂರು ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ."
+  },
+  "password": {
+    "hide": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆಮಾಡಿ",
+    "show": "ಪಾಸ್‌ವರ್ಡ್ ತೋರಿಸಿ"
+  },
+  "sendMoney": {
+    "title": "ಹಣ ಕಳುಹಿಸಿ",
+    "receiverAccount": "ಸ್ವೀಕರಿಸುವವರ ಖಾತೆ ಸಂಖ್ಯೆ",
+    "receiverPlaceholder": "8-12 ಅಂಕೆಯ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "amount": "ಮೊತ್ತ",
+    "amountPlaceholder": "ಮೊತ್ತ ನಮೂದಿಸಿ",
+    "pin": "4 ಅಂಕೆಯ ಸುರಕ್ಷಿತ PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6 ಅಂಕೆಯ OTP ನಮೂದಿಸಿ",
+    "generateOtp": "OTP ಸೃಷ್ಟಿಸಿ",
+    "generating": "ಸೃಷ್ಟಿಸಲಾಗುತ್ತಿದೆ...",
+    "invalidBeforeOtp": "OTP ಸೃಷ್ಟಿಸುವ ಮೊದಲು ಮಾನ್ಯ ಖಾತೆ ಮತ್ತು ಮೊತ್ತ ನಮೂದಿಸಿ.",
+    "otpMissing": "OTP ಲಭ್ಯವಾಗಿಲ್ಲ. ಬ್ಯಾಕೆಂಡ್ ರೀಸ್ಟಾರ್ಟ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "otpGenerated": "OTP ಯಶಸ್ವಿಯಾಗಿ ಸೃಷ್ಟಿಸಲಾಗಿದೆ: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP ಸೃಷ್ಟಿಸಲು ವಿಫಲವಾಗಿದೆ",
+    "invalidSubmit": "ದಯವಿಟ್ಟು ಸರಿಯಾದ ಖಾತೆ, ಮೊತ್ತ, PIN ಮತ್ತು OTP ನಮೂದಿಸಿ.",
+    "generateFirst": "ದಯವಿಟ್ಟು ಮೊದಲು OTP ಸೃಷ್ಟಿಸಿ.",
+    "success": "₹{{amount}} ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ 💸",
+    "failed": "ಹಣ ವರ್ಗಾವಣೆ ವಿಫಲವಾಗಿದೆ",
+    "submit": "ಹಣ ಕಳುಹಿಸಿ"
+  }
+}

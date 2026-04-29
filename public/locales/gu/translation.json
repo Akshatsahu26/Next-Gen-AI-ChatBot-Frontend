@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "બેંકસેવા",
+    "cancel": "રદ કરો",
+    "close": "બંધ કરો",
+    "processing": "પ્રક્રિયા ચાલી રહી છે",
+    "loading": "લોડ થઈ રહ્યું છે",
+    "user": "વપરાશકર્તા"
+  },
+  "language": {
+    "label": "ભાષા",
+    "search": "ભાષા શોધો",
+    "noResults": "કોઈ ભાષા મળી નહીં",
+    "groups": {
+      "indian": "ભારતીય ભાષાઓ",
+      "global": "વૈશ્વિક ભાષાઓ"
+    },
+    "changed": "ભાષા {{language}} માં બદલાઈ"
+  },
+  "navbar": {
+    "logout": "લૉગઆઉટ",
+    "backHome": "હોમ પર પાછા જાઓ"
+  },
+  "login": {
+    "subtitle": "સુરક્ષિત બેંકિંગ ઍક્સેસ",
+    "identifier": "ઇમેઇલ અથવા ફોન",
+    "identifierPlaceholder": "akshat@test.com અથવા 9876543210",
+    "password": "પાસવર્ડ",
+    "rememberMe": "આ ડિવાઇસ પર સાઇન ઇન રાખો",
+    "invalid": "કૃપા કરીને માન્ય ઇમેઇલ/ફોન અને પાસવર્ડ દાખલ કરો (ન્યૂનતમ 6 અક્ષર).",
+    "failed": "લૉગિન નિષ્ફળ. કૃપા કરીને વિગતો ચકાસો.",
+    "signingIn": "સાઇન ઇન થઈ રહ્યું છે...",
+    "submit": "હોમમાં લૉગિન કરો"
+  },
+  "home": {
+    "loadingSecure": "સુરક્ષિત હોમ લોડ થઈ રહ્યું છે...",
+    "sessionExpired": "સેશન સમાપ્ત થયું. કૃપા કરીને ફરીથી લૉગિન કરો.",
+    "failedTransactions": "ટ્રાન્ઝેક્શન્સ લાવવામાં નિષ્ફળ.",
+    "toastBalance": "હાલનો બેલેન્સ: ₹{{value}}",
+    "toastTransactions": "ટ્રાન્ઝેક્શન્સ રિફ્રેશ થયા",
+    "complaintSuccess": "ફરિયાદ સફળતાપૂર્વક નોંધાઈ",
+    "transactionsLoading": "ટ્રાન્ઝેક્શન્સ લોડ થઈ રહ્યા છે..."
+  },
+  "quickActions": {
+    "title": "ઝડપી ક્રિયાઓ",
+    "checkBalance": "બેલેન્સ તપાસો",
+    "sendMoney": "પૈસા મોકલો",
+    "viewTransactions": "ટ્રાન્ઝેક્શન જુઓ",
+    "raiseComplaint": "ફરિયાદ નોંધાવો"
+  },
+  "account": {
+    "overview": "એકાઉન્ટ ઓવરવ્યૂ",
+    "secureNote": "તમારું એકાઉન્ટ BankSeva સુરક્ષિત લૉગિનથી સુરક્ષિત છે."
+  },
+  "balance": {
+    "available": "ઉપલબ્ધ બેલેન્સ",
+    "hide": "બેલેન્સ છુપાવો",
+    "show": "બેલેન્સ બતાવો"
+  },
+  "transactions": {
+    "recent": "તાજેતરના ટ્રાન્ઝેક્શન",
+    "date": "તારીખ",
+    "type": "પ્રકાર",
+    "counterparty": "કાઉન્ટરપાર્ટી",
+    "amount": "રકમ",
+    "credit": "ક્રેડિટ",
+    "debit": "ડેબિટ",
+    "none": "કોઈ ટ્રાન્ઝેક્શન મળ્યા નથી"
+  },
+  "complaint": {
+    "title": "ફરિયાદ નોંધાવો",
+    "titlePlaceholder": "શીર્ષક",
+    "descriptionPlaceholder": "સમસ્યા વર્ણવો",
+    "submitting": "સબમિટ થઈ રહ્યું છે...",
+    "submit": "ફરિયાદ સબમિટ કરો",
+    "success": "ફરિયાદ સબમિટ થઈ. ટિકિટ: {{ticketId}}",
+    "failed": "ફરિયાદ સબમિટ કરવામાં નિષ્ફળ"
+  },
+  "chat": {
+    "title": "BankSeva AI આસિસ્ટન્ટ",
+    "empty": "ફ્રોડ, EMI, ટ્રાન્ઝેક્શન ઇન્સાઇટ્સ અથવા ફરિયાદ મદદ વિશે પૂછો.",
+    "inputPlaceholder": "પ્રશ્ન લખો... (ઉદા., calculate EMI 100000 10 24)",
+    "send": "મોકલો",
+    "failed": "હાલમાં વિનંતી પ્રોસેસ થઈ શકી નથી.",
+    "complaintSuccess": "ફરિયાદ સફળતાપૂર્વક સબમિટ થઈ."
+  },
+  "password": {
+    "hide": "પાસવર્ડ છુપાવો",
+    "show": "પાસવર્ડ બતાવો"
+  },
+  "sendMoney": {
+    "title": "પૈસા મોકલો",
+    "receiverAccount": "પ્રાપ્તકર્તા ખાતા નંબર",
+    "receiverPlaceholder": "8-12 અંકનું ખાતું દાખલ કરો",
+    "amount": "રકમ",
+    "amountPlaceholder": "રકમ દાખલ કરો",
+    "pin": "4-અંકનો સુરક્ષિત PIN",
+    "otp": "OTP",
+    "otpPlaceholder": "6-અંકનો OTP દાખલ કરો",
+    "generateOtp": "OTP જનરેટ કરો",
+    "generating": "જનરેટ થઈ રહ્યું છે...",
+    "invalidBeforeOtp": "OTP જનરેટ કરતા પહેલાં માન્ય ખાતું અને રકમ દાખલ કરો.",
+    "otpMissing": "OTP મળ્યો નથી. કૃપા કરીને બેકએન્ડ રીસ્ટાર્ટ કરીને ફરી પ્રયાસ કરો.",
+    "otpGenerated": "OTP સફળતાપૂર્વક જનરેટ થયો: {{otp}}",
+    "otpAlert": "BankSeva OTP: {{otp}}",
+    "otpFailed": "OTP જનરેટ કરવામાં નિષ્ફળ",
+    "invalidSubmit": "કૃપા કરીને ખાતું, રકમ, PIN અને OTP સાચા દાખલ કરો.",
+    "generateFirst": "કૃપા કરીને પહેલા OTP જનરેટ કરો.",
+    "success": "₹{{amount}} સફળતાપૂર્વક મોકલ્યા 💸",
+    "failed": "ટ્રાન્સફર નિષ્ફળ",
+    "submit": "પૈસા મોકલો"
+  }
+}

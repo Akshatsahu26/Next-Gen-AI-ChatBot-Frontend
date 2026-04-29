@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "processing": "جارٍ المعالجة",
+    "loading": "جارٍ التحميل",
+    "user": "المستخدم"
+  },
+  "language": {
+    "label": "اللغة",
+    "search": "ابحث عن لغة",
+    "noResults": "لم يتم العثور على لغات",
+    "groups": {
+      "indian": "اللغات الهندية",
+      "global": "اللغات العالمية"
+    },
+    "changed": "تم تغيير اللغة إلى {{language}}"
+  },
+  "navbar": {
+    "logout": "تسجيل الخروج",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "login": {
+    "subtitle": "وصول مصرفي آمن",
+    "identifier": "البريد الإلكتروني أو الهاتف",
+    "identifierPlaceholder": "akshat@test.com أو 9876543210",
+    "password": "كلمة المرور",
+    "rememberMe": "إبقائي مسجلاً على هذا الجهاز",
+    "invalid": "يرجى إدخال بريد/هاتف صالح وكلمة مرور (6 أحرف على الأقل).",
+    "failed": "فشل تسجيل الدخول. يرجى التحقق من بياناتك.",
+    "signingIn": "جارٍ تسجيل الدخول...",
+    "submit": "تسجيل الدخول إلى الرئيسية"
+  },
+  "home": {
+    "loadingSecure": "جارٍ تحميل الصفحة الآمنة...",
+    "sessionExpired": "انتهت الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+    "failedTransactions": "تعذر جلب المعاملات.",
+    "toastBalance": "الرصيد الحالي: ₹{{value}}",
+    "toastTransactions": "تم تحديث المعاملات",
+    "complaintSuccess": "تم إرسال الشكوى بنجاح",
+    "transactionsLoading": "جارٍ تحميل المعاملات..."
+  },
+  "quickActions": {
+    "title": "إجراءات سريعة",
+    "checkBalance": "التحقق من الرصيد",
+    "sendMoney": "إرسال الأموال",
+    "viewTransactions": "عرض المعاملات",
+    "raiseComplaint": "تقديم شكوى"
+  },
+  "account": {
+    "overview": "نظرة عامة على الحساب",
+    "secureNote": "حسابك محمي بتسجيل الدخول الآمن من BankSeva."
+  },
+  "balance": {
+    "available": "الرصيد المتاح",
+    "hide": "إخفاء الرصيد",
+    "show": "إظهار الرصيد"
+  },
+  "transactions": {
+    "recent": "آخر المعاملات",
+    "date": "التاريخ",
+    "type": "النوع",
+    "counterparty": "الطرف المقابل",
+    "amount": "المبلغ",
+    "credit": "إيداع",
+    "debit": "خصم",
+    "none": "لا توجد معاملات"
+  },
+  "sendMoney": {
+    "title": "إرسال الأموال",
+    "receiverAccount": "رقم حساب المستلم",
+    "receiverPlaceholder": "أدخل حسابًا من 8 إلى 12 رقمًا",
+    "amount": "المبلغ",
+    "amountPlaceholder": "أدخل المبلغ",
+    "pin": "رقم PIN آمن من 4 أرقام",
+    "otp": "OTP",
+    "otpPlaceholder": "أدخل OTP من 6 أرقام",
+    "generateOtp": "توليد OTP",
+    "generating": "جارٍ التوليد...",
+    "invalidBeforeOtp": "أدخل حساب مستلم ومبلغًا صالحين قبل توليد OTP.",
+    "otpMissing": "لم يتم استلام OTP. أعد تشغيل الخادم الخلفي وحاول مرة أخرى.",
+    "otpGenerated": "تم توليد OTP بنجاح: {{otp}}",
+    "otpAlert": "OTP الخاص بـ BankSeva: {{otp}}",
+    "otpFailed": "فشل توليد OTP",
+    "invalidSubmit": "يرجى إدخال قيم صحيحة للحساب والمبلغ وPIN وOTP.",
+    "generateFirst": "يرجى توليد OTP أولاً.",
+    "success": "تم إرسال ₹{{amount}} بنجاح 💸",
+    "failed": "فشل التحويل",
+    "submit": "إرسال الأموال"
+  },
+  "complaint": {
+    "title": "تقديم شكوى",
+    "titlePlaceholder": "العنوان",
+    "descriptionPlaceholder": "اشرح المشكلة",
+    "submitting": "جارٍ الإرسال...",
+    "submit": "إرسال الشكوى",
+    "success": "تم إرسال الشكوى. رقم التذكرة: {{ticketId}}",
+    "failed": "فشل إرسال الشكوى"
+  },
+  "chat": {
+    "title": "مساعد BankSeva الذكي",
+    "empty": "اسأل عن الاحتيال أو EMI أو تحليلات المعاملات أو المساعدة في الشكاوى.",
+    "inputPlaceholder": "اكتب استفسارًا... (مثال: calculate EMI 100000 10 24)",
+    "send": "إرسال",
+    "failed": "تعذر معالجة الطلب الآن.",
+    "complaintSuccess": "تم إرسال الشكوى بنجاح."
+  },
+  "password": {
+    "hide": "إخفاء كلمة المرور",
+    "show": "إظهار كلمة المرور"
+  }
+}

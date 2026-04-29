@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BankSeva",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "processing": "Procesando",
+    "loading": "Cargando",
+    "user": "Usuario"
+  },
+  "language": {
+    "label": "Idioma",
+    "search": "Buscar idioma",
+    "noResults": "No se encontraron idiomas",
+    "groups": {
+      "indian": "Idiomas de India",
+      "global": "Idiomas globales"
+    },
+    "changed": "Idioma cambiado a {{language}}"
+  },
+  "navbar": {
+    "logout": "Cerrar sesión",
+    "backHome": "Volver al inicio"
+  },
+  "login": {
+    "subtitle": "Acceso bancario seguro",
+    "identifier": "Correo o teléfono",
+    "identifierPlaceholder": "akshat@test.com o 9876543210",
+    "password": "Contraseña",
+    "rememberMe": "Mantener sesión iniciada en este dispositivo",
+    "invalid": "Introduce un correo/teléfono válido y contraseña (mín. 6 caracteres).",
+    "failed": "Error de inicio de sesión. Verifica tus credenciales.",
+    "signingIn": "Iniciando sesión...",
+    "submit": "Entrar al inicio"
+  },
+  "home": {
+    "loadingSecure": "Cargando inicio seguro...",
+    "sessionExpired": "La sesión expiró. Inicia sesión de nuevo.",
+    "failedTransactions": "No se pudieron cargar las transacciones.",
+    "toastBalance": "Saldo actual: ₹{{value}}",
+    "toastTransactions": "Transacciones actualizadas",
+    "complaintSuccess": "Reclamo enviado correctamente",
+    "transactionsLoading": "Cargando transacciones..."
+  },
+  "quickActions": {
+    "title": "Acciones rápidas",
+    "checkBalance": "Consultar saldo",
+    "sendMoney": "Enviar dinero",
+    "viewTransactions": "Ver transacciones",
+    "raiseComplaint": "Presentar reclamo"
+  },
+  "account": {
+    "overview": "Resumen de cuenta",
+    "secureNote": "Tu cuenta está protegida con el acceso seguro de BankSeva."
+  },
+  "balance": {
+    "available": "Saldo disponible",
+    "hide": "Ocultar saldo",
+    "show": "Mostrar saldo"
+  },
+  "transactions": {
+    "recent": "Transacciones recientes",
+    "date": "Fecha",
+    "type": "Tipo",
+    "counterparty": "Contraparte",
+    "amount": "Monto",
+    "credit": "Crédito",
+    "debit": "Débito",
+    "none": "No se encontraron transacciones"
+  },
+  "sendMoney": {
+    "title": "Enviar dinero",
+    "receiverAccount": "Número de cuenta del destinatario",
+    "receiverPlaceholder": "Ingresa una cuenta de 8-12 dígitos",
+    "amount": "Monto",
+    "amountPlaceholder": "Ingresa el monto",
+    "pin": "PIN seguro de 4 dígitos",
+    "otp": "OTP",
+    "otpPlaceholder": "Ingresa OTP de 6 dígitos",
+    "generateOtp": "Generar OTP",
+    "generating": "Generando...",
+    "invalidBeforeOtp": "Ingresa cuenta y monto válidos antes de generar OTP.",
+    "otpMissing": "No se recibió OTP. Reinicia el backend e inténtalo de nuevo.",
+    "otpGenerated": "OTP generado correctamente: {{otp}}",
+    "otpAlert": "OTP de BankSeva: {{otp}}",
+    "otpFailed": "No se pudo generar OTP",
+    "invalidSubmit": "Completa valores válidos de cuenta, monto, PIN y OTP.",
+    "generateFirst": "Primero genera OTP.",
+    "success": "₹{{amount}} enviado correctamente 💸",
+    "failed": "La transferencia falló",
+    "submit": "Enviar dinero"
+  },
+  "complaint": {
+    "title": "Presentar reclamo",
+    "titlePlaceholder": "Título",
+    "descriptionPlaceholder": "Describe el problema",
+    "submitting": "Enviando...",
+    "submit": "Enviar reclamo",
+    "success": "Reclamo enviado. Ticket: {{ticketId}}",
+    "failed": "No se pudo enviar el reclamo"
+  },
+  "chat": {
+    "title": "Asistente IA de BankSeva",
+    "empty": "Pregunta sobre fraude, EMI, análisis de transacciones o ayuda con reclamos.",
+    "inputPlaceholder": "Escribe una consulta... (ej., calcular EMI 100000 10 24)",
+    "send": "Enviar",
+    "failed": "No se pudo procesar la solicitud en este momento.",
+    "complaintSuccess": "Reclamo enviado correctamente."
+  },
+  "password": {
+    "hide": "Ocultar contraseña",
+    "show": "Mostrar contraseña"
+  }
+}
