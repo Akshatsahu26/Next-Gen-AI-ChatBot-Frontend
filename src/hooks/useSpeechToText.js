@@ -15,6 +15,7 @@ export function useSpeechToText({ onResult }) {
     const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
 
     if (!SpeechRecognition) {
+      // eslint-disable-next-line
       setError('Browser not supported')
       return
     }
@@ -23,8 +24,6 @@ export function useSpeechToText({ onResult }) {
     recognition.lang = 'en-IN'
     recognition.interimResults = true
     recognition.maxAlternatives = 1
-
-    let finalTranscript = ''
 
     recognition.onstart = () => {
       setIsListening(true)
@@ -41,15 +40,12 @@ export function useSpeechToText({ onResult }) {
     }
 
     recognition.onresult = (event) => {
-      let interimTranscript = ''
       let newFinal = ''
 
       for (let i = event.resultIndex; i < event.results.length; i++) {
         const transcript = event.results[i][0].transcript
         if (event.results[i].isFinal) {
           newFinal += transcript
-        } else {
-          interimTranscript += transcript
         }
       }
       

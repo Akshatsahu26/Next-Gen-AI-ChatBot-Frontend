@@ -17,11 +17,16 @@ const formatTime = (date) =>
   })
 
 function ChatWindow({ open, onClose, messages, onSend, isTyping, isSpeaking, stopAudio, user }) {
+  console.log('ChatWindow received messages:', messages)
+  console.log('ChatWindow messages count:', messages?.length)
   const listRef = useRef(null)
 
   useEffect(() => {
     if (!listRef.current) return
-    listRef.current.scrollTop = listRef.current.scrollHeight
+    listRef.current.scrollTo({
+      top: listRef.current.scrollHeight,
+      behavior: 'smooth'
+    })
   }, [messages, isTyping, open])
 
   const renderedMessages = useMemo(
@@ -84,14 +89,23 @@ function ChatWindow({ open, onClose, messages, onSend, isTyping, isSpeaking, sto
             Ask anything about fraud, EMI, transactions, or complaints.
           </div>
         ) : (
-          renderedMessages.map((message) => (
-            <ChatMessage
-              key={message.id}
-              role={message.role}
-              text={message.text}
-              timestamp={message.timestamp}
-            />
-          ))
+          renderedMessages
+            .filter(
+              (msg) =>
+                msg &&
+                msg.text &&
+                String(msg.text).trim() !== ''
+            )
+            .map((msg) => (
+              <ChatMessage
+                key={msg.id}
+                role={msg.role}
+                text={msg.text}
+                timestamp={msg.timestamp}
+                action={msg.action}
+                onSend={onSend}
+              />
+            ))
         )}
 
         {isTyping ? <ChatMessage role="assistant" text="" isTyping /> : null}

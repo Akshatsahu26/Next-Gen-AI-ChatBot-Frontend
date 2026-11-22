@@ -3,7 +3,7 @@ import { getToken } from '../utils/authStorage'
 
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || '/api',
-  timeout: 10000,
+  timeout: 45000,
 })
 
 api.interceptors.request.use((config) => {
@@ -104,8 +104,11 @@ export const markNotificationRead = async (id) => {
 }
 
 export const chatWithAI = async (payload) => {
-  const { data } = await api.post('/chat', payload)
-  return data
+  const response = await api.post('/chat', payload)
+  console.log('API RAW RESPONSE:', response.data)
+  console.log('API RAW RESPONSE TYPE:', typeof response.data)
+  console.log('API RAW RESPONSE KEYS:', Object.keys(response.data || {}))
+  return response.data
 }
 
 export const executeAgentLoan = async (payload) => {

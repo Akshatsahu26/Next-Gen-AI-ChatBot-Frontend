@@ -1,3 +1,4 @@
+
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import EMICalculator from '../components/EMICalculator'
@@ -78,8 +79,11 @@ function Loan() {
     }
 
     loadLoans()
-  }, [user?._id])
 
+    window.addEventListener('loan_updated', loadLoans)
+    return () => window.removeEventListener('loan_updated', loadLoans)
+  }, [user?._id])
+  
   const handleLogout = async () => {
     try {
       await logoutUser()
